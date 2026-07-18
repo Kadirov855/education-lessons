@@ -1,5 +1,5 @@
 print("Hello")
-print(2 + 2)
+print(2 + 3)
 
 #2-Qism 
 # bu izoh, kod buni ishga tushirmaydi
@@ -7,7 +7,7 @@ print("This line runs")  # izohlar koddan keyin ham yozilishi mumkin
 
 #3-Qism
 name = "Abdulloh"
-age = 13
+age = 18
 
 #4-Qism
 print(type(13))       # <class 'int'>
