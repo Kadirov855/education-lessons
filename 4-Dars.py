@@ -23,7 +23,7 @@ name = input("What's your name? ")
 print("Hello, " + name)
 
 #6-Qism
-age = 13
+age = 78
 print(f"You are {age} years old")
 
 age = 13
