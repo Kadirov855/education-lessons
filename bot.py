@@ -2,7 +2,6 @@ import asyncio
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 
-# Tokenni to'g'ridan-to me'yoriy matn sifatida kiritamiz
 TOKEN = "8673921151:AAGpLPdYBpOC5a3KxWQyAH-hueHGp2jsBH4"
 
 bot = Bot(token=TOKEN)
