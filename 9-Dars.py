@@ -1,17 +1,17 @@
 def greet():
     print("Hello!")
 
-greet()   # funksiyani chaqirish
-greet()   # uni xohlagancha qayta-qayta chaqirish mumkin
+greet()   
+greet()   
 
 def greet(name):
     print(f"Hello, {name}!")
 
-greet("Alex")
-greet("Maria")
+greet("Abdulloh")
+greet("Jamshid")
 
 def introduce(name, age):
     print(f"{name} is {age} years old")
 
-introduce("Alex", 13)
-
+introduce("Abdulloh", 13)
+introduce("Jamshid", 30)  
